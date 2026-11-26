@@ -9,6 +9,11 @@ export const APP_CONFIG = {
     longitude: 3.0588,
     latitudeDelta: 0.045,
     longitudeDelta: 0.045,
+  } as {
+    latitude: number;
+    longitude: number;
+    latitudeDelta: number;
+    longitudeDelta: number;
   },
   telemetryRefreshIntervalMs: 15000,
 } as const;
